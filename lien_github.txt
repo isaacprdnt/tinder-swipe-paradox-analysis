@@ -1,0 +1,6 @@
+Projet : Tinder - Le Swipe Paradox (Bloc 2 - CDSD)
+Isaac Prudent
+
+Lien GitHub : https://github.com/isaacprdnt/tinder-swipe-paradox-analysis
+
+Le dépôt contient : le notebook d'analyse (Tinder_Project.ipynb), le dataset source, le dictionnaire de données, les visualisations, le support de présentation (Tinder_Swipe_Paradox.pptx) et le README.
